@@ -388,6 +388,12 @@
             "title": "Negotiating Vocabularies at Link Time: A Deterministic Six-Class Compatibility Check for Federated Ontology Modules",
             "doi_url": "https://doi.org/10.5281/zenodo.20751395",
             "github_url": "https://github.com/spectralbranding/federated-negotiation/tree/main"
+          },
+          {
+            "key": "2026br",
+            "title": "Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims",
+            "doi_url": "https://doi.org/10.5281/zenodo.25778376",
+            "github_url": "https://github.com/spectralbranding/orgschema-lab-papers/tree/main/before-after-readings"
           }
         ]
       }
@@ -1051,6 +1057,20 @@
             "github_url": "https://github.com/spectralbranding/sbt-papers/tree/main/prism-o-optimization-depth",
             "article_url": "https://spectralbranding.substack.com/p/there-are-only-so-many-ways-a-brand-number-can-be-wrong",
             "article_title": "Five Ways a Brand Number Can Be Wrong"
+          },
+          {
+            "key": "2026bp",
+            "title": "The Label Moves the Reading: Entity-Name Leakage in Language-Model Dimensional Ratings of a Fixed Text",
+            "doi_url": "https://doi.org/10.5281/zenodo.22161305",
+            "github_url": "https://github.com/spectralbranding/sbt-papers/tree/main/entity-name-leakage",
+            "article_url": "https://spectralbranding.substack.com/p/your-ai-rated-the-text-it-also-rated-the-name",
+            "article_title": "Your AI Rated the Text. It Also Rated the Name."
+          },
+          {
+            "key": "2026br",
+            "title": "Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims",
+            "doi_url": "https://doi.org/10.5281/zenodo.25778376",
+            "github_url": "https://github.com/spectralbranding/orgschema-lab-papers/tree/main/before-after-readings"
           }
         ]
       }
@@ -1240,6 +1260,12 @@
             "github_url": "https://github.com/spectralbranding/sbt-papers/tree/main/prism-o-optimization-depth",
             "article_url": "https://spectralbranding.substack.com/p/there-are-only-so-many-ways-a-brand-number-can-be-wrong",
             "article_title": "Five Ways a Brand Number Can Be Wrong"
+          },
+          {
+            "key": "2026bn",
+            "title": "Verification Bandwidth Under Correlated Evaluators: What an Effective-Sample-Size Statistic Measures in an Acceptance Cascade",
+            "doi_url": "https://doi.org/10.5281/zenodo.21891435",
+            "github_url": "https://github.com/spectralbranding/orgschema-papers/tree/main/verification-bandwidth"
           }
         ]
       }
@@ -1374,6 +1400,20 @@
             "github_url": "https://github.com/spectralbranding/sbt-papers/tree/main/prism-t-version-floor",
             "article_url": "https://spectralbranding.substack.com/p/there-are-only-so-many-ways-a-brand-number-can-be-wrong",
             "article_title": "Five Ways a Brand Number Can Be Wrong"
+          },
+          {
+            "key": "2026bp",
+            "title": "The Label Moves the Reading: Entity-Name Leakage in Language-Model Dimensional Ratings of a Fixed Text",
+            "doi_url": "https://doi.org/10.5281/zenodo.22161305",
+            "github_url": "https://github.com/spectralbranding/sbt-papers/tree/main/entity-name-leakage",
+            "article_url": "https://spectralbranding.substack.com/p/your-ai-rated-the-text-it-also-rated-the-name",
+            "article_title": "Your AI Rated the Text. It Also Rated the Name."
+          },
+          {
+            "key": "2026bq",
+            "title": "Rank Order Under a Capacity Benchmark Is Conditional on the Observation Band and the Delay Horizon",
+            "doi_url": "https://doi.org/10.5281/zenodo.22206844",
+            "github_url": "https://github.com/spectralbranding/band-ordering-experiment/tree/main"
           }
         ]
       }
@@ -1502,6 +1542,12 @@
             "title": "The Producer-Observer Seam: Joining Spectral Brand Theory and Organizational Schema Theory at Meaning, Meaningfulness, and the Perception Cloud",
             "doi_url": "https://doi.org/10.5281/zenodo.21114525",
             "github_url": "https://github.com/spectralbranding/sbt-papers/tree/main/producer-observer-seam"
+          },
+          {
+            "key": "2026bo",
+            "title": "When a Boundary Claim Becomes Testable: A Criterion for Adjudicating Scale-Relative Claims, with One Coded Case",
+            "doi_url": "https://doi.org/10.5281/zenodo.22148374",
+            "github_url": "https://github.com/spectralbranding/philosophy-papers/tree/main/boundary-adjudication"
           }
         ]
       }
