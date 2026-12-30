@@ -12,8 +12,8 @@
     "5. Ground the answer in the widened set; state any paper you could not resolve."
   ],
   "counts": {
-    "papers": 65,
-    "terms": 307,
+    "papers": 66,
+    "terms": 311,
     "citation_edges": 501
   },
   "papers": [
@@ -1215,6 +1215,25 @@
           "observation-band",
           "readout-band",
           "readout-band-dissociation"
+        ],
+        "imports": [],
+        "refines": []
+      }
+    },
+    {
+      "key": "2026br",
+      "title": "Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims",
+      "status": "active",
+      "doi_url": "https://doi.org/10.5281/zenodo.25778376",
+      "github_url": "https://github.com/spectralbranding/orgschema-lab-papers/tree/main/before-after-readings",
+      "thesis": "A manager who changes something and compares a weekly figure before and after meets three readings: the sign of two averages, a control chart read as a verdict, and a two-line rule taken from single-case research. Each column of a table that sets them side by side is a known result of its own literature. The note makes that table for weekly series of the lengths a manager has, names the published source of each column, and adds four things the sources do not give for these lengths: the rule's rates on the series it agrees to read, its behaviour when the change was started after the worst month, the share of autocorrelated series that pass its screen, and a planning table. It claims no novelty beyond an open-source search and ranks no reading above another.",
+      "n_prop_claims": 7,
+      "terms": {
+        "owns": [
+          "chart-read-as-verdict",
+          "readable-window",
+          "start-after-worst-month",
+          "two-line-rule"
         ],
         "imports": [],
         "refines": []
@@ -2600,6 +2619,25 @@
         "refines": []
       },
       "relations": []
+    },
+    {
+      "key": "chart-read-as-verdict",
+      "label": "Chart read as a verdict",
+      "owner": "2026br",
+      "definition": "The use of an individuals control chart, drawn from the weeks before a change, to decide that the change worked because one week after lies beyond a limit on the better side. A misuse of the chart: a point beyond a limit asks for a cause to be looked for and is not a test of a hypothesis.",
+      "papers": {
+        "owns": [
+          "2026br"
+        ],
+        "imports": [],
+        "refines": []
+      },
+      "relations": [
+        {
+          "type": "contrasts",
+          "target": "two-line-rule"
+        }
+      ]
     },
     {
       "key": "choice-operator-floor",
@@ -5335,6 +5373,20 @@
       "relations": []
     },
     {
+      "key": "readable-window",
+      "label": "Window the rule reads",
+      "owner": "2026br",
+      "definition": "A stretch of weeks before and after a start on which the two-line rule makes a reading, that is, on which none of its refusals applies. Rates over the windows the rule reads differ from rates over all windows, where a refusal counts as no claim.",
+      "papers": {
+        "owns": [
+          "2026br"
+        ],
+        "imports": [],
+        "refines": []
+      },
+      "relations": []
+    },
+    {
       "key": "reader-model",
       "label": "reader model",
       "owner": "2026bk",
@@ -6145,6 +6197,20 @@
       "relations": []
     },
     {
+      "key": "start-after-worst-month",
+      "label": "Start after the worst month",
+      "owner": "2026br",
+      "definition": "A change whose first week is the one that follows the worst four-week total among the weeks at which it could have started. Under this selection the four weeks after cannot be worse than the four before unless the start is one of the last four possible starts, whatever the series.",
+      "papers": {
+        "owns": [
+          "2026br"
+        ],
+        "imports": [],
+        "refines": []
+      },
+      "relations": []
+    },
+    {
       "key": "stated-actual-optimization-gap",
       "label": "Stated-actual optimization gap",
       "owner": "2026bd",
@@ -6732,6 +6798,20 @@
           "target": "per-pair-resolution-criterion"
         }
       ]
+    },
+    {
+      "key": "two-line-rule",
+      "label": "Two-line rule",
+      "owner": "2026br",
+      "definition": "A reading of one weekly series before and after a change. The average line and the least-squares trend line of the weeks before are extended over the weeks after; a week after counts when it lies beyond both lines by 0.25 standard deviations of the weeks before; a change is claimed when the count reaches the smallest number that tosses of a fair coin reach with probability at most .05. Its core is the conservative dual-criteria method of single-case research. The form studied adds a refusal to read when the lag-1 correlation of the weeks before exceeds .3, minimum numbers of weeks, and the omission of the last four weeks before a change that was started after a bad spell.",
+      "papers": {
+        "owns": [
+          "2026br"
+        ],
+        "imports": [],
+        "refines": []
+      },
+      "relations": []
     },
     {
       "key": "two-window-falsification",
